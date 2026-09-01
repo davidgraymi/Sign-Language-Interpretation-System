@@ -1,5 +1,5 @@
 matplotlib==3.3.3
-requests==2.25.0
+requests==2.33.0
 autocorrect==2.2.2
 Pattern==3.6
 pandas==1.1.4
